@@ -1,5 +1,10 @@
-_Tag:_ #cybersecurity  #hacking #laboratorio
-
+---
+title: Attacco alle password di windows
+description: "Il processo di esfiltrazione e cracking prevede:"
+tags:
+  - cybersecurity
+  - hacking
+  - laboratorio
 ---
 Il processo di esfiltrazione e cracking prevede:
 

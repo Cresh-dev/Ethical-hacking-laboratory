@@ -1,5 +1,9 @@
-_Tag:_ #cybersecurity  #hacking
-
+---
+title: Introduzione alla terminologia dell'hacking
+description: "Per operare nel settore, dobbiamo stabilire delle definizioni chiare per i concetti cardine:"
+tags:
+  - cybersecurity
+  - hacking
 ---
 Per operare nel settore, dobbiamo stabilire delle definizioni chiare per i concetti cardine:
 
@@ -62,7 +66,7 @@ Un test di penetrazione è un metodo per valutare la sicurezza di un sistema o d
 
 #### Confronto: VA vs PT
 
-![[{4B4B1A84-8C30-431B-9C29-3F24B2E4C588}.png]]
+![[{4B4B1A84-8C30-431B-9C29-3F24B2E4C588}.png|Introduzione alla terminologia dell'hacking — Confronto: VA vs PT]]
 
 Possiamo evidenziare differenze nette tra **Vulnerability Assessment (VA)** e **Penetration Test (PT)**:
 

@@ -1,5 +1,11 @@
-_Tag:_ #cybersecurity  #hacking #va #laboratorio
-
+---
+title: VA con Greenbone OpenVAS (GVM)
+description: OpenVAS è una suite open-source che utilizza un motore di scansione per rilevare vulnerabilità tramite i Network Vulnerability Tests (NVTs).
+tags:
+  - cybersecurity
+  - hacking
+  - va
+  - laboratorio
 ---
 ==OpenVAS è una suite open-source che utilizza un motore di scansione per rilevare vulnerabilità tramite i Network Vulnerability Tests (NVTs)==.
 

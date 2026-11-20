@@ -1,5 +1,10 @@
-_Tag:_ #cybersecurity  #hacking #mitm
-
+---
+title: Man in the Middle Attacks
+description: Un attacco Man-in-the-Middle (MITM) si configura quando un agente malevolo si posiziona in modo trasparente e furtivo all'interno del canale di comunicazione…
+tags:
+  - cybersecurity
+  - hacking
+  - mitm
 ---
 ==Un attacco Man-in-the-Middle (MITM) si configura quando un agente malevolo si posiziona in modo trasparente e furtivo all'interno del canale di comunicazione tra due entità legittime (tipicamente un client e un server)==. La dinamica dell'attacco si sviluppa in tre fasi macroscopiche:
 

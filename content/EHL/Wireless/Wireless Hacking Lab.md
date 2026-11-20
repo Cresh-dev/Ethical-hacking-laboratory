@@ -1,9 +1,14 @@
-_Tag:_ #cybersecurity  #hacking #network 
-
+---
+title: Wireless Hacking Lab
+description: Prima di sferrare qualsiasi attacco, un penetration tester deve mappare il territorio.
+tags:
+  - cybersecurity
+  - hacking
+  - network
 ---
 Prima di sferrare qualsiasi attacco, un penetration tester deve mappare il territorio. Questa pratica prende il nome di **Wardriving**, una tecnica di ricognizione wireless che consiste nel mappare le reti Wi-Fi nelle vicinanze scansionando, in modo attivo o passivo, gli Access Point. L'obiettivo primario non è l'intrusione immediata, ma la raccolta sistematica di metadati tecnici essenziali: SSID (il nome della rete), tipologia di crittografia, potenza del segnale (RSSI) e informazioni sull'hardware (come il MAC address e il vendor). 
 
- ![[Screenshot 2026-06-06 at 07.35.39.png]]
+ ![[wireless-hacking-lab.png|Wireless Hacking Lab]]
 
 ==Per operare senza essere rilevato e senza doversi connettere a un Access Point, l'attaccante deve impostare la propria interfaccia di rete in Monitor Mode==. Questo stato, attivabile tramite tool come `airmon-ng`, permette alla scheda di catturare tutto il traffico aereo 802.11 (management, control e data frames) indipendentemente dal destinatario effettivo. Gli strumenti principali utilizzati in questa fase sono:
 
@@ -39,15 +44,15 @@ Poiché un attacco completo richiede la concatenazione di decine di comandi comp
 **1. Scenario ad Alto Traffico (Cattura Passiva)**: In presenza di una rete WEP in cui gli utenti generano molto traffico, l'attaccante può limitarsi ad ascoltare. Attraverso `airodump-ng`, si accumulano decine di migliaia di frame crittografati e i relativi IV. Raggiunto un numero statisticamente rilevante di pacchetti, si utilizza `aircrack-ng` per effettuare un'analisi statistica sugli IV catturati, arrivando a decifrare la password in chiaro in tempi rapidissimi.
 **2. Scenario a Basso Traffico (Iniezione di Pacchetti)**: Nel mondo reale, una rete potrebbe essere accesa ma inattiva, rendendo impossibile la semplice raccolta passiva. In questo caso si forza attivamente l'Access Point a generare traffico. Poiché l'AP risponde solo ai client associati, l'attaccante utilizza `aireplay-ng` per effettuare una **Fake Authentication**, associando il proprio MAC address a quello del router. Avvenuta la finta autenticazione, si lancia un attacco **ARP Replay**: un pacchetto ARP legittimo precedentemente intercettato viene reiniettato migliaia di volte verso l'AP. Questo stimola l'AP a inviare innumerevoli pacchetti crittografati di risposta, portando l'attaccante ad accumulare velocemente i circa 20.000-25.000 IV necessari per lanciare la decodifica finale con `aircrack-ng`.
 
-![[Pasted image 20260614150714.png]]
+![[wireless-hacking-lab-attacchi-a-reti-con-crittografia-wep.png|Wireless Hacking Lab — Attacchi a Reti con Crittografia WEP]]
 
 ### Attacchi a Reti con Crittografia WPA/WPA2 (Personal)
 
 ==A differenza del WEP, il WPA2 non è vulnerabile ad attacchi diretti agli algoritmi crittografici (essendo basato su AES). Il focus si sposta quindi sulla variante WPA2-Personal, in cui tutti i client di una singola rete si basano su una Pre-Shared Key (PSK) o password comune. La vulnerabilità risiede nello scambio iniziale di autenticazione, noto come 4-Way Handshake==. 
 
-![[Pasted image 20260606074710.png]]
+![[wireless-hacking-lab-attacchi-a-reti-con-crittografia-wpa-wpa2-personal.png|Wireless Hacking Lab — Attacchi a Reti con Crittografia WPA/WPA2 (Personal)]]
 
 Poiché questo scambio avviene solo quando un client si connette, l'attaccante deve provocarlo attivamente. Ciò si ottiene tramite un attacco di **Deauthentication**: si sfruttano frame di gestione 802.11 (che per natura in WPA/WPA2 non sono crittografati) per inviare falsi comandi di disconnessione al client bersaglio. Il client, vedendosi espulso dalla rete, tenterà automaticamente una riconnessione, eseguendo nuovamente il 4-Way Handshake. Avendo `airodump-ng` in ascolto, l'attaccante cattura la conversazione e ne salva i file. A quel punto si abbandona l'attacco di rete per passare al cracking offline: si fornisce l'handshake e un dizionario di password comuni (come _rockyou.txt_) al tool `aircrack-ng`, che tenta un attacco di forza bruta estraendo le chiavi PMK derivate dal dizionario fino a trovare la corrispondenza esatta.
 
-![[Pasted image 20260614150811.png]]
+![[wireless-hacking-lab-attacchi-a-reti-con-crittografia-wpa-wpa2-personal-2.png|Wireless Hacking Lab — Attacchi a Reti con Crittografia WPA/WPA2 (Personal) (2)]]
 

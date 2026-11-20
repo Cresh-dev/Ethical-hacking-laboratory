@@ -1,5 +1,9 @@
-_Tag:_ #cybersecurity  #hacking
-
+---
+title: Test manuale per vulnerabilità
+description: Sebbene gli scanner automatizzati (VA) siano utili, il testing manuale è fondamentale perché gli strumenti automatici spesso non rilevano vulnerabilità…
+tags:
+  - cybersecurity
+  - hacking
 ---
 ==Sebbene gli scanner automatizzati ([[Vulnerability Assessment|VA]]) siano utili, il testing manuale è fondamentale perché gli strumenti automatici spesso non rilevano vulnerabilità complesse== come i **difetti di logica** o i **problemi di workflow**. L'analisi manuale permette una valutazione mirata basata sul contesto e sull'esperienza.
 
@@ -15,7 +19,7 @@ Per testare un'applicazione web, è necessario interagire con i parametri URL e 
 
 L'**SQL Injection** rimane una delle minacce principali (OWASP Top 10) per le applicazioni web che utilizzano database. Si verifica quando ==l'input dell'utente viene concatenato direttamente nelle query SQL senza validazione==. Un attaccante può inserire frammenti di codice come `' OR '1'='1` per rendere la condizione della query sempre vera, estraendo così l'intero contenuto di una tabella. 
 
-![[Screenshot 2026-05-16 at 11.12.29.png]]
+![[test-manuale-per-vulnerabilita-sql-injection-sqli-e-manipolazione-del-database.png|Test manuale per vulnerabilità — SQL Injection (SQLi) e Manipolazione del Database]]
 
 ## Cross-Site Scripting (XSS)
 
@@ -37,7 +41,7 @@ Si verifica quando ==l'input dell'utente viene passato direttamente a comandi de
 
 I siti web sono "stateless" (senza memoria): ogni richiesta HTTP è indipendente dalle altre. ==Per evitare che si debba inserire username e password a ogni click, il server genera un codice identificativo unico quando si effettua il login e lo invia al browser sotto forma di cookie==. 
 
-![[Screenshot 2026-05-16 at 11.51.33.png]]
+![[test-manuale-per-vulnerabilita-sicurezza-dei-cookie.png|Test manuale per vulnerabilità — Sicurezza dei Cookie]]
 
 **PHPSESSID** è il nome standard che il linguaggio PHP dà al cookie di sessione. Quel lungo codice alfanumerico è la "chiave d'accesso". Chiunque possieda quel codice può farsi passare per l'utente senza bisogno delle sue credenziali (attacco chiamato **Session Hijacking** o dirottamento della sessione).
 
@@ -55,6 +59,6 @@ Sono state scoperte numerose vulnerabilità nell'implementazione e nella progett
 
 - **POODLE**: Un ==attacco che forza il downgrade della connessione a protocolli obsoleti come SSLv3 per decifrare le comunicazioni==.
 
-![[Screenshot 2026-05-16 at 11.56.59.png]]
+![[test-manuale-per-vulnerabilita-ssl-tls-e-vulnerabilita-legacy.png|Test manuale per vulnerabilità — SSL/TLS e Vulnerabilità Legacy]]
 
 - **Heartbleed**: Una ==falla nell'estensione Heartbeat di OpenSSL che permette di leggere la memoria del server senza autenticazione==. Sebbene il laboratorio mostri che il server DVWA possa non essere vulnerabile, è un test fondamentale da eseguire con script Nmap.

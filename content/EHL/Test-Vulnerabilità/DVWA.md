@@ -1,5 +1,10 @@
-_Tag:_ #cybersecurity  #hacking #laboratorio
-
+---
+title: DVWA
+description: Utilizzando Hackbar all'interno dell'ambiente Damn Vulnerable Web Application (DVWA), è possibile estrarre username e hash delle password degli utenti.
+tags:
+  - cybersecurity
+  - hacking
+  - laboratorio
 ---
 Utilizzando **Hackbar** all'interno dell'ambiente Damn Vulnerable Web Application (DVWA), è possibile estrarre username e hash delle password degli utenti. La mitigazione richiede la sanificazione degli input e un'architettura a tre livelli (UI, Application, Data) basata sul modello **Zero Trust**.
 
@@ -11,4 +16,4 @@ Quando le protezioni lato client (come JavaScript) impediscono l'invio di input 
 2. Si attiva il "Break" (icona rossa) per bloccare ogni richiesta.
 3. Si manipolano i dati (es. cambiare username o password) e si inoltra il pacchetto "manomesso" al server. Un'alternativa professionale molto diffusa è **Burp Suite**.
 
-![[Screenshot 2026-05-16 at 11.13.42.png]]
+![[dvwa-intercettazione-e-proxy-owasp-zap.png|DVWA — Intercettazione e Proxy: OWASP ZAP]]

@@ -1,5 +1,10 @@
-_Tag:_ #cybersecurity  #hacking #linux
-
+---
+title: Ottenere info su linux
+description: L'enumerazione è una fase fondamentale di qualsiasi penetration test.
+tags:
+  - cybersecurity
+  - hacking
+  - linux
 ---
 L'enumerazione è una fase fondamentale di qualsiasi [[Penetration Test|penetration test]]. ==L'obiettivo principale è costruire una comprensione completa dell'ambiente di destinazione, analizzando il sistema operativo, gli account utente, i servizi in esecuzione, la rete e la struttura del file system==. Questo processo non deve essere visto come una lista di controllo rigida, ma come un'attività iterativa in cui ogni nuova informazione guida le indagini successive, influenzando direttamente il successo delle future attività di "exploitation" ed "escalation" dei privilegi.
 

@@ -1,10 +1,15 @@
-_Tag:_ #cybersecurity  #hacking #network
-
+---
+title: Network Sniffing
+description: Il Network Sniffing è una tecnica di attacco passiva o attiva che consiste nell'intercettazione, cattura e analisi dei pacchetti dati trasmessi su una rete…
+tags:
+  - cybersecurity
+  - hacking
+  - network
 ---
 Il **Network Sniffing** è una ==tecnica di attacco passiva o attiva che consiste nell'intercettazione, cattura e analisi dei pacchetti dati trasmessi su una rete cablata (Ethernet) o wireless (Wi-Fi)==.
 
 - **Finalità:** Raccolta di informazioni sensibili per scopi di ricognizione o per facilitare attacchi successivi.
-- **Target:** Protocolli insicuri o non crittografati che espongono credenziali e dati di configurazione, come **HTTP, SMTP, POP3, IMAP, FTP e TELNET** .
+- **Target:** Protocolli insicuri o non crittografati che espongono credenziali e dati di configurazione, come **HTTP, SMTP, POP3, IMAP, FTP e TELNET**.
 - **Ambiente:** L'attacco è più agevole in reti locali (LAN) o Wi-Fi rispetto a reti vaste come Internet.
 
 Per eseguire lo sniffing, le interfacce di rete devono operare in modalità specifiche per superare i filtri hardware standard:

@@ -1,5 +1,10 @@
-_Tag:_ #cybersecurity  #hacking #network 
-
+---
+title: Wireless hacking
+description: Le reti wireless sono diventate il metodo dominante di connettività grazie alla loro mobilità, facilità di implementazione e scalabilità.
+tags:
+  - cybersecurity
+  - hacking
+  - network
 ---
 Le reti wireless sono diventate il metodo dominante di connettività grazie alla loro mobilità, facilità di implementazione e scalabilità. Tuttavia, a differenza delle reti cablate dove è richiesto un accesso fisico per intercettare i dati, ==le comunicazioni wireless avvengono su un mezzo condiviso (le frequenze radio). Questo significa che il segnale si estende oltre i confini fisici degli edifici, permettendo a qualsiasi dispositivo nelle vicinanze di monitorare o interagire con la rete==. Per comprendere gli attacchi, è fondamentale conoscere la terminologia di base:
 

@@ -1,5 +1,9 @@
-_Tag:_ #cybersecurity  #hacking
-
+---
+title: Linux penetration test
+description: Lo scopo principale è illustrare l'intero processo di validazione e sfruttamento delle vulnerabilità precedentemente identificate su un sistema bersaglio (in…
+tags:
+  - cybersecurity
+  - hacking
 ---
 ==Lo scopo principale è illustrare l'intero processo di validazione e sfruttamento delle vulnerabilità precedentemente identificate su un sistema bersaglio ==(in questo caso la macchina virtuale _OWASP Broken Web Applications_) utilizzando una piattaforma di attacco basata su _Kali Linux_.
 

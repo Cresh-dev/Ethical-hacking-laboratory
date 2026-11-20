@@ -1,5 +1,12 @@
-_Tag:_ #cybersecurity  #hacking #metasploit #brute-force #laboratorio
-
+---
+title: Tomcat Brute force
+description: Questa esercitazione si concentra sul Brute Force contro l'interfaccia di gestione di Apache Tomcat, un server ampiamente utilizzato per l'esecuzione di…
+tags:
+  - cybersecurity
+  - hacking
+  - metasploit
+  - brute-force
+  - laboratorio
 ---
 ==Questa esercitazione si concentra sul Brute Force contro l'interfaccia di gestione di Apache Tomcat, un server ampiamente utilizzato per l'esecuzione di applicazioni web basate su Java (come Servlet e JSP)==. In questo scenario, l'obiettivo non è sfruttare una vulnerabilità del codice, ma colpire una configurazione debole o predefinita del sistema.
 

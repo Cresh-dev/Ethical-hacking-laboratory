@@ -1,5 +1,9 @@
-_Tag:_ #cybersecurity  #hacking
-
+---
+title: Hacker's Enemies
+description: "Nel panorama della sicurezza informatica moderna, si assiste a una transizione fondamentale: il passaggio da una prospettiva prettamente offensiva (black hat…"
+tags:
+  - cybersecurity
+  - hacking
 ---
 Nel panorama della sicurezza informatica moderna, si assiste a una transizione fondamentale: il passaggio da una prospettiva prettamente offensiva (_black hat perspective_), focalizzata sullo studio e sullo sfruttamento delle vulnerabilità, a una visione difensiva integrata. La cybersecurity contemporanea si configura come un **processo continuo e dinamico** di attacco, difesa e costante miglioramento, abbandonando l'idea obsoleta che la sicurezza possa essere garantita dall'adozione di un singolo prodotto o strumento.
 
@@ -29,7 +33,7 @@ La struttura del SOC ha attraversato cinque generazioni storiche dettate dall'ev
 
 ==I modelli di difesa tradizionali consideravano la rete aziendale divisa rigidamente in una zona interna "fidata" (_Trusted_) e una esterna "non fidata" (_Untrusted_), affidando la sicurezza a barriere perimetrali (Firewall e VPN). Questo approccio è fallimentare di fronte alle minacce moderne, poiché non contrasta i movimenti laterali degli attaccanti o le minacce interne (_Malicious Insiders_)==. Il paradigma moderno è il **Zero Trust Approach**, governato dal principio cardine **"never trust, always verify"**.
 
-![[Screenshot 2026-05-19 at 11.02.28.png]]
+![[hacker-s-enemies-strategie-architetturali-dal-modello-perimetrale-al-zero-trust.png|Hacker's Enemies — Strategie Architetturali: Dal Modello Perimetrale al Zero Trust]]
 
 In un ecosistema Zero Trust, la fiducia intrinseca è considerata una vulnerabilità. I pilastri di questa architettura prevedono:
 
@@ -54,7 +58,7 @@ La protezione dell'infrastruttura richiede una suite integrata di strumenti spec
 
 ### Sicurezza degli Endpoint ed Evoluzione dei Sistemi di Rilevamento
 
-==I sistemi antivirus tradizionali basati esclusivamente su firme sono considerati obsoleti: la rapidità con cui il malware moderno muta (l'82% rimane attivo per meno di un'ora e il 70% appare una sola volta) rende inefficace questo approccio statistico==. Si è passati quindi ai sistemi di **Advanced Endpoint Protection (AEP)** e alle piattaforme **EDR/XDR**. Queste tecnologie sfruttano l'**Advanced Machine Learning (ML)** e l'**Intelligenza Artificiale (AI)** per analizzare enormi dataset di telemetria e monitorare il comportamento di script e file. L'EDR registra gli eventi degli endpoint in un database centrale per attività di investigazione ; l'**XDR (Extended Detection & Response)** estende questa visibilità proattiva correlando i dati cross-domain tra reti, endpoint e infrastrutture cloud.
+==I sistemi antivirus tradizionali basati esclusivamente su firme sono considerati obsoleti: la rapidità con cui il malware moderno muta (l'82% rimane attivo per meno di un'ora e il 70% appare una sola volta) rende inefficace questo approccio statistico==. Si è passati quindi ai sistemi di **Advanced Endpoint Protection (AEP)** e alle piattaforme **EDR/XDR**. Queste tecnologie sfruttano l'**Advanced Machine Learning (ML)** e l'**Intelligenza Artificiale (AI)** per analizzare enormi dataset di telemetria e monitorare il comportamento di script e file. L'EDR registra gli eventi degli endpoint in un database centrale per attività di investigazione; l'**XDR (Extended Detection & Response)** estende questa visibilità proattiva correlando i dati cross-domain tra reti, endpoint e infrastrutture cloud.
 
 ## Automazione, Threat Intelligence e Gestione degli Incidenti
 
@@ -62,7 +66,7 @@ L'efficacia della difesa moderna è legata alla capacità di orchestrare i compo
 
 ### Il Ruolo del SIEM e del SOAR
 
-![[Pasted image 20260529181513.png]]
+![[hacker-s-enemies-il-ruolo-del-siem-e-del-soar.png|Hacker's Enemies — Il Ruolo del SIEM e del SOAR]]
 
 - **SIEM:** ==Funge da strato di visibilità centrale. Raccoglie i log da fonti eterogenee, ne esegue la correlazione in tempo reale e storicizzata==, e supporta la prioritizzazione degli incidenti tramite cruscotti di monitoraggio e KPI.
 - **SOAR:** ==Risolve il problema dei tempi di reazione manuali (che per un singolo evento di analisi di un indicatore di compromesso o aggiornamento di un ticket richiedono mediamente 25 minuti) riducendoli a circa 1 minuto tramite l'automazione==. Il SOAR opera su tre direttrici:
@@ -70,7 +74,7 @@ L'efficacia della difesa moderna è legata alla capacità di orchestrare i compo
     - _Automation:_ Esecuzione automatica di script ed integrazioni API per compiti standardizzati.
     - _Response:_ Case management, reportistica e collaborazione del team durante l'incidente.
 
-![[Pasted image 20260529181448.png]]
+![[hacker-s-enemies-il-ruolo-del-siem-e-del-soar-2.png|Hacker's Enemies — Il Ruolo del SIEM e del SOAR (2)]]
 
 ==Questi strumenti sono alimentati dalla Cyber Threat Intelligence (CTI), ovvero la raccolta e l'analisi sistematica del ciclo di vita e delle metodologie operative degli avversari. L'output più pragmatico della CTI è la condivisione bidirezionale in tempo reale degli Indicators of Compromise (IoC) (indirizzi IP malevoli, domini, URL, hash di file), che consente una difesa coordinata e istantanea dell'intera infrastruttura aziendale.==
 
@@ -105,27 +109,27 @@ Per proteggere il protocollo TCP dall'esaurimento delle risorse causato da conne
 
 1. **Transparent Proxy Authentication (SYN-Cookie):** ==L'appliance di sicurezza intercetta il pacchetto SYN della sorgente e risponde con un pacchetto SYN-ACK contenente un "cookie" crittografico nei campi sequenza. Se il client è legittimo, risponderà con un ACK contenente il cookie validato==, completando l'autenticazione ed inserendo l'IP in una tabella di white-list prima di permettere l'effettivo _delayed binding_ della sessione con il server reale.
 
-![[Pasted image 20260529182349.png]]
+![[hacker-s-enemies-meccanismi-di-protezione-a-livello-di-trasporto-syn-protection.png|Hacker's Enemies — Meccanismi di Protezione a Livello di Trasporto (SYN Protection)]]
 
 2. **Safe Reset Authentication:** ==Il sistema invia al client un pacchetto di ACK contenente un numero di sequenza volutamente non valido. Un client conforme agli standard RFC risponderà inviando un pacchetto di RST e rieseguendo un nuovo tentativo di handshake SYN entro 3 secondi==. Verificata la corrispondenza temporale e strutturale di questa risposta, la sorgente viene considerata autentica.
 
-![[Pasted image 20260529182403.png]]
+![[hacker-s-enemies-meccanismi-di-protezione-a-livello-di-trasporto-syn-protection-2.png|Hacker's Enemies — Meccanismi di Protezione a Livello di Trasporto (SYN Protection) (2)]]
 
 ### Meccanismi di Protezione Comportamentale (HTTP e DNS)
 
 - **Behavioral Analysis HTTP:** V==iene stabilita una linea di base (baseline) del traffico HTTP legittimo. In caso di deviazioni anomale, il sistema applica una tecnica di Selective Challenge inviando codici di reindirizzamento HTTP 302 Redirection (con annesso Set-Cookie) o script JavaScript==. I browser reali eseguono lo script o onorano il redirect inserendosi automaticamente tra le sorgenti lecite, mentre i bot degli attaccanti falliscono la sfida e vengono bloccati.
 
-![[Pasted image 20260529182313.png]]
+![[hacker-s-enemies-meccanismi-di-protezione-comportamentale-http-e-dns.png|Hacker's Enemies — Meccanismi di Protezione Comportamentale (HTTP e DNS)]]
 
 - **Behavioral Analysis DNS:** Sfrutta i controlli di conformità RFC. ==Un client DNS legittimo, di fronte a un mancato soddisfacimento di una richiesta entro una finestra temporale, ritrasmetterà la medesima query==. Attraverso un meccanismo di _Selective Discard_, il sistema monitora la frequenza e la conformità di queste risposte alzando il punteggio reputazionale del client, preservando così l'esperienza utente ed evitando l'alerting asimmetrico.
 
-![[Pasted image 20260529182328.png]]
+![[hacker-s-enemies-meccanismi-di-protezione-comportamentale-http-e-dns-2.png|Hacker's Enemies — Meccanismi di Protezione Comportamentale (HTTP e DNS) (2)]]
 
 ### Mitigazione Volumetrica tramite BGP Diversion
 
 Quando il volume dell'attacco DDoS satura la banda passante della rete locale di destinazione, l'attivazione di difese on-premise diventa impossibile. Si ricorre quindi alla **BGP Diversion (BGP Rerouting)**. ==Sfruttando le tabelle di instradamento del Border Gateway Protocol, l'intero traffico destinato alla rete della vittima viene deviato verso infrastrutture cloud distribuite o centri di pulizia dedicati, noti come Scrubbing Centers. All'interno dello scrubbing center il traffico viene analizzato, i pacchetti malevoli vengono scartati e solo il traffico "pulito" (_clean traffic_) viene reinstradato (tramite tunnel dedicati) verso il datacenter originario, garantendo la continuità operativa del servizio==.
 
-![[Pasted image 20260529182418.png]]
+![[hacker-s-enemies-mitigazione-volumetrica-tramite-bgp-diversion.png|Hacker's Enemies — Mitigazione Volumetrica tramite BGP Diversion]]
 
 ### Network Access Control (NAC)
 

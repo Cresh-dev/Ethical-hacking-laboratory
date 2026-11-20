@@ -1,5 +1,9 @@
-_Tag:_ #cybersecurity  #hacking
-
+---
+title: Password Attacks
+description: Il password cracking è il processo di reverse-engineering o recupero di una password in chiaro a partire dalla sua rappresentazione cifrata o hash memorizzata…
+tags:
+  - cybersecurity
+  - hacking
 ---
 ==Il password cracking è il processo di reverse-engineering o recupero di una password in chiaro a partire dalla sua rappresentazione cifrata o hash memorizzata in un sistema di autenticazione==. In ambito di [[Penetration Test|penetration testing]], l'obiettivo è identificare configurazioni errate o credenziali deboli.
 
@@ -25,7 +29,7 @@ Gli attacchi offline si focalizzano sulla compromissione di hash estratti localm
 
 $$\$id\$salt\$hash$$
 
-![[Screenshot 2026-05-18 at 15.53.07.png]]
+![[password-attacks-l-ambiente-linux.png|Password Attacks — L'Ambiente Linux]]
 
 L'identificatore `\$id\$` definisce l'algoritmo di hashing utilizzato:
 
@@ -47,7 +51,7 @@ L'efficacia delle tecniche d'attacco evidenzia la necessità di solide politiche
 
 1. **Complessità e Lunghezza:** L'entropia della password è la prima difesa. I dati statistici (riferiti a una stazione di calcolo avanzata dotata di 12 GPU RTX 5090 contro un hash protetto da bcrypt) dimostrano che una password di soli numeri o di sole lettere minuscole viene violata istantaneamente fino a lunghezze elevate. Al contrario, l'adozione di stringhe alfanumeriche complesse con simboli e una lunghezza minima di 12-14 caratteri sposta il tempo teorico di cracking su scale temporali di milioni o miliardi di anni.
 
-![[Screenshot 2026-05-19 at 09.35.03.png]]
+![[password-attacks-strategie-difensive-e-mitigazione-del-rischio.png|Password Attacks — Strategie Difensive e Mitigazione del Rischio]]
 
 2. **Esclusione del riutilizzo:** Evitare la replicazione delle credenziali su piattaforme diverse previene gli attacchi di _credential stuffing_ in caso di data breach.
 3. **Password Manager:** Utilizzo di gestori crittografici per generare e mantenere password ad alta entropia.

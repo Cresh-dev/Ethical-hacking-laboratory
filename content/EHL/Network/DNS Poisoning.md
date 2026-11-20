@@ -1,9 +1,16 @@
-_Tag:_ #cybersecurity  #hacking #network #mitm #laboratorio
-
+---
+title: DNS Poisoning
+description: Il DNS Poisoning (o DNS Spoofing) è una tecnica di attacco informatico che mira a corrompere l'integrità del sistema di risoluzione dei nomi (DNS), manipolando…
+tags:
+  - cybersecurity
+  - hacking
+  - network
+  - mitm
+  - laboratorio
 ---
 Il **DNS Poisoning** (o DNS Spoofing) è una ==tecnica di attacco informatico che mira a corrompere l'integrità del sistema di risoluzione dei nomi (DNS), manipolando le risposte in modo che un client risolva un dominio legittimo verso un indirizzo IP malevolo controllato dall'attaccante==.
 
-![[Pasted image 20260331110021.png]]
+![[dns-poisoning.png|DNS Poisoning]]
 
 ## Dinamica dell'Attacco Man-in-the-Middle
 

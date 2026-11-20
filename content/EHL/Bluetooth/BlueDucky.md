@@ -1,5 +1,11 @@
-_Tag:_ #cybersecurity  #hacking #bluetooth #laboratorio
-
+---
+title: BlueDucky
+description: In questo scenario il problema risiede nella gestione degli host HID all'interno di BlueZ (e nelle implementazioni Android non patchate, in particolare dalle…
+tags:
+  - cybersecurity
+  - hacking
+  - bluetooth
+  - laboratorio
 ---
 ==In questo scenario il problema risiede nella gestione degli host HID all'interno di BlueZ (e nelle implementazioni Android non patchate, in particolare dalle versioni 11 alla 14). La falla permette a una periferica Bluetooth non autenticata (l'attaccante) di forzare la creazione di una connessione cifrata fingendosi un dispositivo di input (come una tastiera HID)==. Poiché i sistemi operativi tendono a fidarsi implicitamente delle tastiere, l'attaccante può **iniettare sequenze di tasti arbitrarie** senza che l'utente debba confermare l'accoppiamento (comportamento assimilabile a un attacco _zero-click_). L'attacco richiede la prossimità fisica (~100 metri), estendibile con antenne speciali. Ha un punteggio CVSS di **6.2 (Medium)**.
 

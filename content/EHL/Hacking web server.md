@@ -1,5 +1,9 @@
-_Tag:_ #cybersecurity  #hacking
-
+---
+title: Hacking web server
+description: In questa situazione viene simulato uno scenario reale di penetration testing, partendo dai risultati di una precedente fase di Vulnerability Assessment (VA)…
+tags:
+  - cybersecurity
+  - hacking
 ---
 ==In questa situazione viene simulato uno scenario reale di penetration testing, partendo dai risultati di una precedente fase di [[Vulnerability Assessment]] (VA) eseguita con scanner automatici== (come [[VA con Greenbone OpenVAS (GVM)|Greenbone]] o [[VA con Nessus|Nessus]]). Per comprendere i vettori di attacco, viene analizzato il flusso di interazione _request-response_ a tre livelli (architettura _3-Tier_) che si attiva digitando un URL:
 
@@ -9,9 +13,9 @@ _Tag:_ #cybersecurity  #hacking
     - I contenuti _statici_ (es. HTML) vengono restituiti direttamente.
     - I contenuti _dinamici_ (es. PHP, JSP, ASP) vengono inoltrati al motore applicativo.
 4. **Logica di Business (Tier 2):** L'Application Server elabora il codice lato server.
-5. **Accesso ai Dati (Tier 3):** Se necessario, l'applicazione interroga il Database backend per recuperare le informazioni e generare dinamicamente la risposta , la quale viene infine inviata al browser per il _rendering_ all'utente.
+5. **Accesso ai Dati (Tier 3):** Se necessario, l'applicazione interroga il Database backend per recuperare le informazioni e generare dinamicamente la risposta, la quale viene infine inviata al browser per il _rendering_ all'utente.
 
-![[Screenshot 2026-05-21 at 09.54.02.png]]
+![[hacking-web-server.png|Hacking web server]]
 
 ## Vettori di Attacco e Flaws Applicativi
 

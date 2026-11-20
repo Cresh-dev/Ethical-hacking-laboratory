@@ -1,5 +1,10 @@
-_Tag:_ #cybersecurity  #hacking #linux
-
+---
+title: Basi di Linux
+description: Linux non è un sistema operativo completo, ma un kernel (il cuore del sistema) che gestisce hardware, memoria e processi.
+tags:
+  - cybersecurity
+  - hacking
+  - linux
 ---
 Linux non è un sistema operativo completo, ma un **kernel** (il cuore del sistema) che gestisce hardware, memoria e processi. Attorno ad esso nascono le **distribuzioni** (come Ubuntu, Kali Linux o Debian), ognuna con scopi diversi.
 
@@ -33,7 +38,7 @@ I permessi sono di tre tipi: **Read (r)**, **Write (w)** ed **Execute (x)**. Pos
 - **Utenti:** ==Le informazioni sugli utenti sono in /etc/passwd. Gli utenti con UID 0 hanno privilegi di root (amministratore).==
 - **Password:** ==Nei sistemi moderni, le password cifrate (hash) sono conservate in /etc/shadow, leggibile solo da root per motivi di sicurezza==.
 
-![[Screenshot 2026-05-14 at 16.01.35.png]]
+![[basi-di-linux-gestione-di-utenti-e-password.png|Basi di Linux — Gestione di Utenti e Password]]
 
 ## Strumenti e Automazione
 

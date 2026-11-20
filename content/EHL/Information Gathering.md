@@ -1,5 +1,9 @@
-_Tag:_ #cybersecurity  #hacking
-
+---
+title: Information Gathering
+description: La fase di Information Gathering (raccolta informazioni), nota anche come Reconnaissance (ricognizione), è definita come il primo e fondamentale stadio di un…
+tags:
+  - cybersecurity
+  - hacking
 ---
 La **fase di Information Gathering** (raccolta informazioni), nota anche come **Reconnaissance** (ricognizione), è definita come il ==primo e fondamentale stadio di un processo di hacking o [[Penetration Test|penetration test]]. Il principio cardine è che una maggiore quantità di dati sul bersaglio aumenta proporzionalmente le probabilità di successo dell'exploitation==. La raccolta informazioni si divide in due metodologie principali:
 
@@ -16,7 +20,7 @@ Si può tener conto di diverse tecniche per ottenere dati tecnici specifici.
 - **Reverse IP Lookup:** Tecnica per individuare altri siti web ospitati sullo stesso server fisico del bersaglio. Strumenti comuni: `yougetsignal.com` o `reverseip.domaintools.com`.
 - **Localizzazione IP:** Utilizzo del comando `ping` per ottenere l'indirizzo IP del server e successiva geolocalizzazione tramite strumenti come `ip-tracker.org`.
 
-![[Screenshot 2026-06-05 at 23.51.55.png]]
+![[information-gathering-identificazione-di-dominio-e-server.png|Information Gathering — Identificazione di Dominio e Server]]
 
 ### Analisi della Rete (Traceroute)
 

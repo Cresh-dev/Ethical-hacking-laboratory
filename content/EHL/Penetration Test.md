@@ -1,9 +1,14 @@
-_Tag:_ #cybersecurity  #hacking #pt
-
+---
+title: Penetration Test
+description: Il Penetration Testing viene definito come una simulazione autorizzata e controllata di un attacco informatico, il cui obiettivo primario è identificare e…
+tags:
+  - cybersecurity
+  - hacking
+  - pt
 ---
 ==Il Penetration Testing viene definito come una simulazione autorizzata e controllata di un attacco informatico, il cui obiettivo primario è identificare e valutare le debolezze di sicurezza di un sistema prima che possano essere sfruttate da criminali informatici==. A differenza delle analisi teoriche, il PT ha un approccio pratico che dimostra come le vulnerabilità possano essere sfruttate nel mondo reale, fornendo preziose indicazioni per migliorare la sicurezza complessiva di un'organizzazione. Esistono due macro-categorie principali di test: il penetration test _esterno_ e quello _interno_. 
 
-![[Screenshot 2026-04-28 at 18.39.11.png]]
+![[penetration-test.png|Penetration Test]]
 
 Il test esterno simula un attacco proveniente dall'esterno dell'organizzazione, concentrandosi sui servizi esposti pubblicamente su Internet, come i server web, i gateway VPN e i server di posta. Al contrario, il test interno parte dal presupposto che l'attaccante abbia già ottenuto un accesso alla rete aziendale, permettendo di valutare i danni che potrebbero derivare da una minaccia interna o da un dispositivo compromesso.
 

@@ -1,5 +1,10 @@
-_Tag:_ #cybersecurity  #hacking #bluetooth
-
+---
+title: Bluetooth Hacking
+description: Il Bluetooth è una tecnologia di comunicazione wireless a corto raggio progettata per lo scambio di dati a basso consumo energetico tra dispositivi vicini…
+tags:
+  - cybersecurity
+  - hacking
+  - bluetooth
 ---
 ==Il Bluetooth è una tecnologia di comunicazione wireless a corto raggio progettata per lo scambio di dati a basso consumo energetico tra dispositivi vicini, come smartphone, laptop, cuffie, wearable e sistemi IoT==. Opera nella banda di frequenza ISM a **2.4 GHz** e supporta svariate funzionalità, tra cui lo streaming audio, lo scambio di file, la sincronizzazione e la connettività delle periferiche wireless. Tuttavia, il fatto che i dispositivi Bluetooth pubblicizzino continuamente la propria presenza per stabilire relazioni di fiducia introduce inevitabilmente **rischi di sicurezza e privacy**, specialmente se non configurati correttamente.
 

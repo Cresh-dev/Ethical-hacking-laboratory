@@ -1,9 +1,13 @@
-_Tag:_ #cybersecurity  #hacking
-
+---
+title: Ciclo di vita dell'attacco informatico
+description: "Il ciclo si divide in due macro-fasi: l'ottenimento dell'Accesso Non Autorizzato (fasi 1-3) e l'Uso Non Autorizzato del sistema (fasi 4-6)."
+tags:
+  - cybersecurity
+  - hacking
 ---
 Il ciclo si divide in due macro-fasi: l'ottenimento dell'**Accesso Non Autorizzato** (fasi 1-3) e l'**Uso Non Autorizzato** del sistema (fasi 4-6).
 
-![[{836227C2-8C33-44E1-B1E2-2FB65719269D}.png]]
+![[{836227C2-8C33-44E1-B1E2-2FB65719269D}.png|Ciclo di vita dell'attacco informatico]]
 
 ## 1. Ricognizione
 

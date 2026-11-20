@@ -1,9 +1,16 @@
-_Tag:_ #cybersecurity  #hacking #network #mitm #laboratorio
-
+---
+title: ARP Poisoning
+description: L'Address Resolution Protocol (ARP) mappa gli indirizzi IP (Layer 3) ai MAC address (Layer 2).
+tags:
+  - cybersecurity
+  - hacking
+  - network
+  - mitm
+  - laboratorio
 ---
 L'**Address Resolution Protocol (ARP)** mappa gli indirizzi IP (Layer 3) ai MAC address (Layer 2). ==Essendo un protocollo stateless e privo di autenticazione, si basa sulla fiducia intrinseca delle risposte ricevute==.
 
-![[{651886FB-B6CA-47F3-9738-5109EBE5D356}.png]]
+![[{651886FB-B6CA-47F3-9738-5109EBE5D356}.png|ARP Poisoning]]
 
 ## Dinamica dell'Attacco Man-in-the-Middle
 
@@ -21,7 +28,7 @@ L'esercitazione pratica si concentra sull'uso di strumenti specifici per posizio
 4. **Targeting:** Si aggiunge l'IP del client Windows (`192.168.56.2`) al **Target 1**. Si aggiunge l'IP del server OWASP-BWA (`192.168.56.3`) al **Target 2**.
 5. **Esecuzione dell'Attacco:** Si attiva l'**ARP Poisoning** dal menu MITM (icona del globo), selezionando l'opzione specifica per iniziare a inviare pacchetti falsificati.
 
-![[Pasted image 20260331100124.png]]
+![[arp-poisoning-esercitazione.png|ARP Poisoning — Esercitazione]]
 
 #### Risultati e Analisi
 

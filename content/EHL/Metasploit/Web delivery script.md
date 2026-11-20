@@ -1,5 +1,11 @@
-_Tag:_ #cybersecurity  #hacking #metasploit #laboratorio
-
+---
+title: Web delivery script
+description: Il Web Delivery Script, è un modulo estremamente versatile che permette di distribuire ed eseguire payload tramite linguaggi di scripting (come PHP, Python o…
+tags:
+  - cybersecurity
+  - hacking
+  - metasploit
+  - laboratorio
 ---
 Il **Web Delivery Script**, è un modulo estremamente versatile che permette di distribuire ed eseguire payload tramite linguaggi di scripting (come PHP, Python o PowerShell). ==Questo scenario è fondamentale per comprendere gli attacchi "fileless", dove il codice malevolo non viene necessariamente salvato sul disco rigido della vittima, riducendo drasticamente le tracce lasciate==.
 

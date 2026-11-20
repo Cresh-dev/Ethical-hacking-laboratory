@@ -1,9 +1,16 @@
-_Tag:_ #cybersecurity  #hacking #mitm #network #laboratorio
-
+---
+title: Intercettazione HTTPS MITM con SSLSplit
+description: L'attacco MITM viene esteso al canale cifrato mediante l'applicativo SSLSplit, un proxy trasparente orientato alla scomposizione delle sessioni SSL/TLS.
+tags:
+  - cybersecurity
+  - hacking
+  - mitm
+  - network
+  - laboratorio
 ---
 ==L'attacco [[Man in the Middle Attacks|MITM]] viene esteso al canale cifrato mediante l'applicativo SSLSplit, un proxy trasparente orientato alla scomposizione delle sessioni SSL/TLS==.
 
-![[Screenshot 2026-05-18 at 10.36.52.png]]
+![[intercettazione-https-mitm-con-sslsplit.png|Intercettazione HTTPS MITM con SSLSplit]]
 
 La procedura operativa consta dei seguenti passaggi:
 

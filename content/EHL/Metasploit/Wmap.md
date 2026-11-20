@@ -1,5 +1,11 @@
-_Tag:_ #cybersecurity  #hacking #scanning #laboratorio
-
+---
+title: Wmap
+description: Wmap, un potente modulo di Metasploit derivato dallo strumento SQLMap, concepito per automatizzare la scansione di vulnerabilità web.
+tags:
+  - cybersecurity
+  - hacking
+  - scanning
+  - laboratorio
 ---
 ==Wmap, un potente modulo== di [[Exploitation con Metasploit|Metasploit]] derivato dallo strumento SQLMap, ==concepito per automatizzare la scansione di vulnerabilità web==. A differenza delle precedenti esercitazioni mirate a un singolo servizio, Wmap analizza l'intera applicazione web alla ricerca di falle comuni. In questo scenario, il target è **WackoPicko**, un'applicazione volutamente vulnerabile inclusa nella suite _OWASP Broken Web Applications_, utilizzata per scopi didattici.
 

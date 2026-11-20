@@ -1,5 +1,10 @@
-_Tag:_ #cybersecurity  #hacking #laboratorio 
-
+---
+title: Creazione di un PDF malevolo
+description: "Il flusso di questo attacco prevede l'uso di Metasploit Framework:"
+tags:
+  - cybersecurity
+  - hacking
+  - laboratorio
 ---
 Il flusso di questo attacco prevede l'uso di [[Exploitation con Metasploit|Metasploit]] Framework:
 
