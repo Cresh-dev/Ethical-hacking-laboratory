@@ -10,7 +10,7 @@ tags:
 ---
 L'**Address Resolution Protocol (ARP)** mappa gli indirizzi IP (Layer 3) ai MAC address (Layer 2). ==Essendo un protocollo stateless e privo di autenticazione, si basa sulla fiducia intrinseca delle risposte ricevute==.
 
-![[{651886FB-B6CA-47F3-9738-5109EBE5D356}.png|ARP Poisoning]]
+![[arp-poisoning.png|ARP Poisoning]]
 
 ## Dinamica dell'Attacco Man-in-the-Middle
 

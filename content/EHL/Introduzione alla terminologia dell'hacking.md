@@ -66,7 +66,7 @@ Un test di penetrazione è un metodo per valutare la sicurezza di un sistema o d
 
 #### Confronto: VA vs PT
 
-![[{4B4B1A84-8C30-431B-9C29-3F24B2E4C588}.png|Introduzione alla terminologia dell'hacking — Confronto: VA vs PT]]
+![[introduzione-alla-terminologia-dell-hacking-confronto-va-vs-pt.png|Introduzione alla terminologia dell'hacking — Confronto: VA vs PT]]
 
 Possiamo evidenziare differenze nette tra **Vulnerability Assessment (VA)** e **Penetration Test (PT)**:
 
